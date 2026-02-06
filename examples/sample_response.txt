@@ -1,0 +1,25 @@
+Sample response (illustrative):
+
+Hello,
+
+Thanks for your request. Here’s an itemized quote based on current pricing and volume discounts:
+
+1) Glossy paper (A4 glossy)
+- Quantity: 500
+- Unit price: $0.20
+- Subtotal: $100.00
+- Volume discount: 10% ($10.00)
+- Total: $90.00
+
+2) Cardstock
+- Quantity: 200
+- Unit price: $0.15
+- Subtotal: $30.00
+- Volume discount: 5% ($1.50)
+- Total: $28.50
+
+Estimated delivery date: 2025-04-22
+
+Please confirm if you would like to proceed with the available items.
+
+SALES_DATA: [{"item_name": "Glossy paper", "quantity": 500, "total_price": 90.0}, {"item_name": "Cardstock", "quantity": 200, "total_price": 28.5}]

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "beavers-choice"
+version = "0.1.0"
+description = "Multi-agent operations system for Beaver's Choice Paper Company"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai",
+    "python-dotenv",
+    "smolagents",
+]
+
+[project.scripts]
+beavers-choice = "beavers_choice.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/beavers_choice"]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
